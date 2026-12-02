@@ -1,0 +1,29 @@
+validação,modelo,Moran_residuos,p
+Aleatória,Trecho + distâncias,0.544229488500619,0.001
+Blocos 3°,Trecho + distâncias,0.6479062397526983,0.001
+BR inteira fora,Trecho + distâncias,0.686417742375674,0.001
+Teste independente,Trecho + distâncias,0.6788588058907351,0.001
+Aleatória,Trecho + ambiente,-0.012529531161554136,0.164
+Blocos 3°,Trecho + ambiente,0.5485668029730968,0.001
+BR inteira fora,Trecho + ambiente,0.5945450853104751,0.001
+Teste independente,Trecho + ambiente,0.575480797613924,0.001
+Aleatória,Trecho + ambiente + coordenadas,0.01610958684349584,0.086
+Blocos 3°,Trecho + ambiente + coordenadas,0.5354495048185934,0.001
+BR inteira fora,Trecho + ambiente + coordenadas,0.5976720706876283,0.001
+Teste independente,Trecho + ambiente + coordenadas,0.5725473568642598,0.001
+Aleatória,Trecho + distâncias + ambiente,-0.022247423528813395,0.032
+Blocos 3°,Trecho + distâncias + ambiente,0.5440017943339018,0.001
+BR inteira fora,Trecho + distâncias + ambiente,0.5898948943434141,0.001
+Teste independente,Trecho + distâncias + ambiente,0.5720745350968067,0.001
+Aleatória,Trecho + distâncias + ambiente + kNN,-0.106099616046958,0.001
+Blocos 3°,Trecho + distâncias + ambiente + kNN,0.5544730944225994,0.001
+BR inteira fora,Trecho + distâncias + ambiente + kNN,0.614690888835701,0.001
+Teste independente,Trecho + distâncias + ambiente + kNN,0.5616577739983836,0.001
+Aleatória,Trecho + distâncias + ambiente + buffers + kNN,-0.10579246705891301,0.001
+Blocos 3°,Trecho + distâncias + ambiente + buffers + kNN,0.5548687996061762,0.001
+BR inteira fora,Trecho + distâncias + ambiente + buffers + kNN,0.6150408796438687,0.001
+Teste independente,Trecho + distâncias + ambiente + buffers + kNN,0.5591416372181778,0.001
+Aleatória,Trecho + distâncias + ambiente + buffers + kNN + coord,-0.10866179120982379,0.001
+Blocos 3°,Trecho + distâncias + ambiente + buffers + kNN + coord,0.5559124830633231,0.001
+BR inteira fora,Trecho + distâncias + ambiente + buffers + kNN + coord,0.6239808279781063,0.001
+Teste independente,Trecho + distâncias + ambiente + buffers + kNN + coord,0.5395185028674355,0.001

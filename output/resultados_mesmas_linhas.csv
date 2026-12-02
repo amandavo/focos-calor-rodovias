@@ -1,0 +1,29 @@
+validação,modelo,linhas,R2
+Blocos 3°,RF-GLS,7924,0.010836613136564921
+Blocos 3°,Média,7924,-0.03089692842885494
+Blocos 3°,Linear,7924,-0.10818302891565512
+Blocos 3°,Spatial lag,7924,-0.0006481914476770267
+Blocos 3°,Spatial lag (GMM),7924,-0.23650624484669303
+Blocos 3°,RF,7924,0.019986124116905146
+Blocos 3°,RF + coordenadas,7924,0.16321979179425228
+Teste independente,RF-GLS,3143,0.015080572680365889
+Teste independente,Média,3143,-0.12214280482480766
+Teste independente,Linear,3143,-0.25875007205546896
+Teste independente,Spatial lag,3143,0.07035346659782815
+Teste independente,Spatial lag (GMM),3143,0.026852615451889772
+Teste independente,RF,3143,-0.18692794920585043
+Teste independente,RF + coordenadas,3143,-0.05408392179771293
+Blocos 3°,RF-GLS (parâmetros fixos),7924,0.003604472672266157
+Blocos 3°,Média,7924,-0.03089692842885494
+Blocos 3°,Linear,7924,-0.10818302891565512
+Blocos 3°,Spatial lag,7924,-0.0006481914476770267
+Blocos 3°,Spatial lag (GMM),7924,-0.23650624484669303
+Blocos 3°,RF,7924,0.019986124116905146
+Blocos 3°,RF + coordenadas,7924,0.16321979179425228
+Teste independente,RF-GLS (parâmetros fixos),3143,0.011761409343330143
+Teste independente,Média,3143,-0.12214280482480766
+Teste independente,Linear,3143,-0.25875007205546896
+Teste independente,Spatial lag,3143,0.07035346659782815
+Teste independente,Spatial lag (GMM),3143,0.026852615451889772
+Teste independente,RF,3143,-0.18692794920585043
+Teste independente,RF + coordenadas,3143,-0.05408392179771293

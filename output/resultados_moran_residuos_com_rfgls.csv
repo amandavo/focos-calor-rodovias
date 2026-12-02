@@ -1,0 +1,33 @@
+validação,modelo,Moran_residuos,p
+Aleatória,Média,0.6849196950261732,0.001
+Blocos 3°,Média,0.6808355812138,0.001
+BR inteira fora,Média,0.6965439562467294,0.001
+Teste independente,Média,0.6601516717246073,0.001
+Aleatória,Linear,0.6773984689381232,0.001
+Blocos 3°,Linear,0.6982042081950087,0.001
+BR inteira fora,Linear,0.7393903179457783,0.001
+Teste independente,Linear,0.7122452510929714,0.001
+Aleatória,Spatial lag,0.0961769497901996,0.001
+Blocos 3°,Spatial lag,0.6548499061895874,0.001
+BR inteira fora,Spatial lag,0.7318643122798577,0.001
+Teste independente,Spatial lag,0.6340318768247624,0.001
+Aleatória,Spatial lag (GMM),-0.0304663209776545,0.005
+Blocos 3°,Spatial lag (GMM),0.7132727984791055,0.001
+BR inteira fora,Spatial lag (GMM),0.7713730129604708,0.001
+Teste independente,Spatial lag (GMM),0.6420136375032299,0.001
+Aleatória,RF,0.6156162020323571,0.001
+Blocos 3°,RF,0.6440919683505226,0.001
+BR inteira fora,RF,0.6979350936639972,0.001
+Teste independente,RF,0.6832071648437922,0.001
+Aleatória,RF + coordenadas,0.2213638293742078,0.001
+Blocos 3°,RF + coordenadas,0.5440020048177036,0.001
+BR inteira fora,RF + coordenadas,0.6222689367275955,0.001
+Teste independente,RF + coordenadas,0.6489737614142488,0.001
+Aleatória,RF-GLS,-0.11028800623428389,0.001
+Blocos 3°,RF-GLS,0.6336229275343117,0.001
+BR inteira fora,RF-GLS,0.5872843874937731,0.001
+Teste independente,RF-GLS,0.6699971601446338,0.001
+Aleatória,RF-GLS (parâmetros fixos),-0.11104563034769152,0.001
+Blocos 3°,RF-GLS (parâmetros fixos),0.6335038177196028,0.001
+BR inteira fora,RF-GLS (parâmetros fixos),0.5926406249737687,0.001
+Teste independente,RF-GLS (parâmetros fixos),0.6689174554829859,0.001

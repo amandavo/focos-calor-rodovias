@@ -1,0 +1,25 @@
+validação,modelo,Moran_residuos,p
+Aleatória,Trecho,0.6156162020323572,0.001
+Blocos 3°,Trecho,0.6440919683505225,0.001
+BR inteira fora,Trecho,0.6979246667329103,0.001
+Teste independente,Trecho,0.6832071648437922,0.001
+Aleatória,Trecho + coordenadas,0.22148476261062816,0.001
+Blocos 3°,Trecho + coordenadas,0.5439184519210226,0.001
+BR inteira fora,Trecho + coordenadas,0.6222269850723688,0.001
+Teste independente,Trecho + coordenadas,0.6488647139852725,0.001
+Aleatória,Trecho + buffers,0.6174749353546117,0.001
+Blocos 3°,Trecho + buffers,0.6517444820344945,0.001
+BR inteira fora,Trecho + buffers,0.696760698043978,0.001
+Teste independente,Trecho + buffers,0.6831567796158586,0.001
+Aleatória,Trecho + kNN,0.07596829801213947,0.001
+Blocos 3°,Trecho + kNN,0.6061837386921215,0.001
+BR inteira fora,Trecho + kNN,0.6520947908062031,0.001
+Teste independente,Trecho + kNN,0.660146798152912,0.001
+Aleatória,Trecho + buffers + kNN,0.1545387064377348,0.001
+Blocos 3°,Trecho + buffers + kNN,0.6256004943929538,0.001
+BR inteira fora,Trecho + buffers + kNN,0.6587053134110368,0.001
+Teste independente,Trecho + buffers + kNN,0.6637375797255379,0.001
+Aleatória,Trecho + buffers + kNN + coord,0.06773415646848581,0.001
+Blocos 3°,Trecho + buffers + kNN + coord,0.5785001717588131,0.001
+BR inteira fora,Trecho + buffers + kNN + coord,0.6291324061274647,0.001
+Teste independente,Trecho + buffers + kNN + coord,0.6334580240464545,0.001
